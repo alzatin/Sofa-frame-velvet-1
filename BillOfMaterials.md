@@ -3,6 +3,7 @@
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
 |#8 x 3/4 in pan head wood screw (brackets)|152|$0.00||
-|#8 x 1-1/4 in flat head wood screw (face to face layers)|74|$0.00||
-|#8 x 2 in flat head wood screw (deck, base and slats into edges)|68|$0.00||
-|Total: |294|$0.00| |
+|#8 x 1-1/4 in flat head wood screw (face to face layers)|70|$0.00||
+|#8 x 2 in flat head wood screw (seat frame, base and slats into edges)|72|$0.00||
+|2 in elastic upholstery webbing, front to back strap (allow 32 in each)|19|$0.00||
+|Total: |313|$0.00| |
