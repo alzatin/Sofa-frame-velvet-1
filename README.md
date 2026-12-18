@@ -17,5 +17,38 @@
 
 
 
- 
+ # Sofa frame, ready to upholster
+
+A plywood sofa frame with a seat. It has 48 CNC-cut parts, the longest 35.5 in, held together with slots, screws and 38 copies of one 3D printed bracket. Overall size is about 81 x 43 x 26.25 in, with the seat deck at 12 in.
+
+## Inputs
+
+- **Ply_thick**: the measured thickness of your plywood. Measure it before cutting, because every slot depends on it.
+- **Screw_Hole**: diameter of the screw holes. The default, 3/16 in, needs a 1/8 in bit. For a 1/4 in bit, use at least 0.26 and screws with washer heads.
+- **Seat_Height**: height of the top of the seat deck, before cushions.
+- **Total_Width, Total_Depth, Total_Height**: size of the base and height of the ribs. After changing one, check that every part is still under 36 in. Width and depth have only been checked at the default size.
+
+## Make
+
+- Cut the parts from the Cut Layout: five 96 x 48 in sheets of 3/4 in plywood at the default size. After any change, compute the layout again and look for overlapping parts before cutting.
+- Print 38 copies of Bracket.
+- Drill small pilot holes wherever a screw goes into the edge of a part or into a backing piece.
+
+## Assemble
+
+1. **Seat box.** Join the two Back_rail halves with their splice. Slot the four dividers into the back rail. Add the side rails and the inner front rail with brackets on the inside corners.
+2. **Front.** Screw the three outer front rail pieces over the inner ones. Their joints are staggered.
+3. **Base.** Set the box on the three base panels and screw up through the base with 2 in screws.
+4. **Ribs.** Push the bottom tab of each rib into its base slot. Screw the four back ribs to the dividers and the two front ribs to the front rail. Fix the four side ribs to the side rails with two brackets each, and the two corner ribs to the base with one bracket each.
+5. **Slats.** Set the back and arm slats into the rib notches and screw them on. Screw through each front rib into the end of the arm slat.
+6. **Top rail.** Fit the lower layer over the rib tabs and fix it with one bracket per rib. Screw the upper layer on top so its joints are staggered from the ones below.
+7. **Seat deck.** Screw the batten under the joint between the two deck panels, then screw the deck to the box.
+
+## Before upholstering
+
+Round over every edge that fabric will touch. The strength has not been calculated or load tested, so test the bare frame carefully first.
+
+The first version of the frame is kept in Original_design. It is not part of the output.
+
+
 

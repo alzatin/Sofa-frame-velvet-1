@@ -2,4 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Total: |0|$0.00| |
+|#8 x 3/4 in pan head wood screw (brackets)|152|$0.00||
+|#8 x 1-1/4 in flat head wood screw (face to face layers)|74|$0.00||
+|#8 x 2 in flat head wood screw (deck, base and slats into edges)|68|$0.00||
+|Total: |294|$0.00| |
