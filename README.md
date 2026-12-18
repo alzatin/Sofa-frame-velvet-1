@@ -11,6 +11,8 @@
 - **Total_Depth** (number)
 - **Ply_thick** (number)
 - **Total_Width** (number)
+- **Seat_Height** (number)
+- **Screw_Hole** (number)
 
 
 
