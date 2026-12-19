@@ -19317,9 +19317,10 @@
     {
       "atomType": "Input",
       "x": 0.0181,
-      "y": 0.3069,
+      "y": 0.3082,
       "uniqueID": "id-54",
       "name": "Ply_thick",
+      "type": "boolean",
       "options": []
     },
     {

@@ -9,7 +9,7 @@
 - **Total_Height** (range)
 - **Wing_Width** (number)
 - **Total_Depth** (number)
-- **Ply_thick** (number)
+- **Ply_thick** (boolean)
 - **Total_Width** (number)
 - **Seat_Height** (number)
 - **Screw_Hole** (number)
