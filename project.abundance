@@ -17685,8 +17685,8 @@
     },
     {
       "atomType": "ExtractTag",
-      "x": 0.72,
-      "y": 0.15,
+      "x": 0.6743,
+      "y": 0.137,
       "uniqueID": "id-12477",
       "name": "Extract wood",
       "ioValues": [
@@ -19324,8 +19324,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.7358,
-      "y": 0.2976,
+      "x": 0.7608,
+      "y": 0.387,
       "uniqueID": "id-6522",
       "name": "Cut Layout",
       "ioValues": [
@@ -19816,8 +19816,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2723,
-      "y": 0.4144,
+      "x": 0.2696,
+      "y": 0.4212,
       "uniqueID": "id-7744",
       "name": "Original_design",
       "topLevel": false,
