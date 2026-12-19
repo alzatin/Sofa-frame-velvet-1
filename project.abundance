@@ -49,8 +49,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.65,
-      "y": 0.4,
+      "x": 0.5601,
+      "y": 0.3767,
       "uniqueID": "id-10005",
       "ioValues": [
         {
@@ -16939,8 +16939,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.65,
-      "y": 0.75,
+      "x": 0.6264,
+      "y": 0.6062,
       "uniqueID": "id-12339",
       "name": "Screws",
       "topLevel": false,
@@ -19816,8 +19816,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.277,
-      "y": 0.4137,
+      "x": 0.275,
+      "y": 0.4144,
       "uniqueID": "id-7744",
       "name": "Original_design",
       "topLevel": false,
@@ -30342,7 +30342,7 @@
     {
       "atomType": "Molecule",
       "x": 0.2,
-      "y": 0.85,
+      "y": 0.8356,
       "uniqueID": "id-9272",
       "name": "Bracket",
       "topLevel": false,
