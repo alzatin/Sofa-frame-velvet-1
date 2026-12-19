@@ -11598,8 +11598,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4,
-      "y": 0.48,
+      "x": 0.3345,
+      "y": 0.4851,
       "uniqueID": "id-11381",
       "name": "Top_rail",
       "topLevel": false,
@@ -19334,8 +19334,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.7193,
-      "y": 0.2199,
+      "x": 0.7358,
+      "y": 0.2976,
       "uniqueID": "id-6522",
       "name": "Cut Layout",
       "ioValues": [
@@ -19826,8 +19826,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3455,
-      "y": 0.5365,
+      "x": 0.277,
+      "y": 0.4137,
       "uniqueID": "id-7744",
       "name": "Original_design",
       "topLevel": false,
