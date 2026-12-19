@@ -57,5 +57,7 @@ Round over every edge that fabric will touch. The strength, including the inward
 
 The first version of the frame is kept in Original_design. It is not part of the output.
 
+__GEOMETRY_INPUT__
+
 
 

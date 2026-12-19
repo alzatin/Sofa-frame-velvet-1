@@ -38,8 +38,8 @@
   "allAtoms": [
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.1261,
+      "x": 0.0181,
+      "y": 0.1096,
       "uniqueID": "id-10",
       "name": "Total_Height",
       "type": "range",
@@ -331,24 +331,24 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.1261,
+                      "x": 0.0181,
+                      "y": 0.1096,
                       "uniqueID": "id-13116",
                       "name": "X_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2018,
+                      "x": 0.0181,
+                      "y": 0.1754,
                       "uniqueID": "id-13117",
                       "name": "Y_Length",
                       "options": []
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2775,
+                      "x": 0.0181,
+                      "y": 0.2411,
                       "uniqueID": "id-13118",
                       "name": "Radius",
                       "options": []
@@ -516,8 +516,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 4,
-                  "currentEquation": "4"
+                  "ioValue": 4
                 },
                 {
                   "name": "Geometry",
@@ -569,8 +568,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-10057",
                   "name": "Number",
                   "type": "number",
@@ -578,8 +577,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-10058",
                   "name": "Geometry",
                   "type": "geometry",
@@ -587,8 +586,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-10059",
                   "name": "distX",
                   "type": "number",
@@ -596,8 +595,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-10060",
                   "name": "distY",
                   "type": "number",
@@ -605,8 +604,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-10061",
                   "name": "distZ",
                   "type": "number",
@@ -1605,8 +1604,7 @@
                       "ioValues": [
                         {
                           "name": "Number",
-                          "ioValue": 4,
-                          "currentEquation": "4"
+                          "ioValue": 4
                         },
                         {
                           "name": "Geometry",
@@ -1657,8 +1655,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-10260",
                           "name": "Number",
                           "type": "number",
@@ -1666,8 +1664,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-10261",
                           "name": "Geometry",
                           "type": "geometry",
@@ -1675,8 +1673,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-10262",
                           "name": "distX",
                           "type": "number",
@@ -1684,8 +1682,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-10263",
                           "name": "distY",
                           "type": "number",
@@ -1693,8 +1691,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-10264",
                           "name": "distZ",
                           "type": "number",
@@ -1996,8 +1994,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-10324",
                           "name": "Number",
                           "type": "number",
@@ -2005,8 +2003,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-10325",
                           "name": "Geometry",
                           "type": "geometry",
@@ -2014,8 +2012,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-10326",
                           "name": "distX",
                           "type": "number",
@@ -2023,8 +2021,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-10327",
                           "name": "distY",
                           "type": "number",
@@ -2032,8 +2030,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-10328",
                           "name": "distZ",
                           "type": "number",
@@ -2877,8 +2875,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-10480",
                           "name": "Number",
                           "type": "number",
@@ -2886,8 +2884,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-10481",
                           "name": "Geometry",
                           "type": "geometry",
@@ -2895,8 +2893,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-10482",
                           "name": "distX",
                           "type": "number",
@@ -2904,8 +2902,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-10483",
                           "name": "distY",
                           "type": "number",
@@ -2913,8 +2911,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-10484",
                           "name": "distZ",
                           "type": "number",
@@ -3216,8 +3214,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-10544",
                           "name": "Number",
                           "type": "number",
@@ -3225,8 +3223,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-10545",
                           "name": "Geometry",
                           "type": "geometry",
@@ -3234,8 +3232,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-10546",
                           "name": "distX",
                           "type": "number",
@@ -3243,8 +3241,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-10547",
                           "name": "distY",
                           "type": "number",
@@ -3252,8 +3250,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-10548",
                           "name": "distZ",
                           "type": "number",
@@ -3701,8 +3699,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-10627",
                   "name": "Number",
                   "type": "number",
@@ -3710,8 +3708,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-10628",
                   "name": "Geometry",
                   "type": "geometry",
@@ -3719,8 +3717,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-10629",
                   "name": "distX",
                   "type": "number",
@@ -3728,8 +3726,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-10630",
                   "name": "distY",
                   "type": "number",
@@ -3737,8 +3735,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-10631",
                   "name": "distZ",
                   "type": "number",
@@ -4334,8 +4332,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 10,
-                  "currentEquation": "10"
+                  "ioValue": 10
                 },
                 {
                   "name": "y length",
@@ -4545,8 +4542,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-10779",
                   "name": "Number",
                   "type": "number",
@@ -4554,8 +4551,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-10780",
                   "name": "Geometry",
                   "type": "geometry",
@@ -4563,8 +4560,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-10781",
                   "name": "distX",
                   "type": "number",
@@ -4572,8 +4569,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-10782",
                   "name": "distY",
                   "type": "number",
@@ -4581,8 +4578,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-10783",
                   "name": "distZ",
                   "type": "number",
@@ -4885,8 +4882,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-10843",
                   "name": "Number",
                   "type": "number",
@@ -4894,8 +4891,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-10844",
                   "name": "Geometry",
                   "type": "geometry",
@@ -4903,8 +4900,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-10845",
                   "name": "distX",
                   "type": "number",
@@ -4912,8 +4909,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-10846",
                   "name": "distY",
                   "type": "number",
@@ -4921,8 +4918,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-10847",
                   "name": "distZ",
                   "type": "number",
@@ -5819,8 +5816,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-10939",
               "name": "Number",
               "type": "number",
@@ -5828,8 +5825,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-10940",
               "name": "Geometry",
               "type": "geometry",
@@ -5837,8 +5834,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-10941",
               "name": "distX",
               "type": "number",
@@ -5846,8 +5843,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0181,
+              "y": 0.3069,
               "uniqueID": "id-10942",
               "name": "distY",
               "type": "number",
@@ -5855,8 +5852,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0181,
+              "y": 0.3727,
               "uniqueID": "id-10943",
               "name": "distZ",
               "type": "number",
@@ -6107,8 +6104,7 @@
           "ioValues": [
             {
               "name": "Number",
-              "ioValue": 4,
-              "currentEquation": "4"
+              "ioValue": 4
             },
             {
               "name": "Geometry",
@@ -6160,8 +6156,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-11003",
               "name": "Number",
               "type": "number",
@@ -6169,8 +6165,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-11004",
               "name": "Geometry",
               "type": "geometry",
@@ -6178,8 +6174,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-11005",
               "name": "distX",
               "type": "number",
@@ -6187,8 +6183,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0181,
+              "y": 0.3069,
               "uniqueID": "id-11006",
               "name": "distY",
               "type": "number",
@@ -6196,8 +6192,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0181,
+              "y": 0.3727,
               "uniqueID": "id-11007",
               "name": "distZ",
               "type": "number",
@@ -6526,8 +6522,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-11073",
               "name": "Number",
               "type": "number",
@@ -6535,8 +6531,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-11074",
               "name": "Geometry",
               "type": "geometry",
@@ -6544,8 +6540,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-11075",
               "name": "distX",
               "type": "number",
@@ -6553,8 +6549,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0181,
+              "y": 0.3069,
               "uniqueID": "id-11076",
               "name": "distY",
               "type": "number",
@@ -6562,8 +6558,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0181,
+              "y": 0.3727,
               "uniqueID": "id-11077",
               "name": "distZ",
               "type": "number",
@@ -6890,8 +6886,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-11143",
               "name": "Number",
               "type": "number",
@@ -6899,8 +6895,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-11144",
               "name": "Geometry",
               "type": "geometry",
@@ -6908,8 +6904,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-11145",
               "name": "distX",
               "type": "number",
@@ -6917,8 +6913,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0181,
+              "y": 0.3069,
               "uniqueID": "id-11146",
               "name": "distY",
               "type": "number",
@@ -6926,8 +6922,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0181,
+              "y": 0.3727,
               "uniqueID": "id-11147",
               "name": "distZ",
               "type": "number",
@@ -7283,8 +7279,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-13212",
               "name": "Number",
               "type": "number",
@@ -7292,8 +7288,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-13213",
               "name": "Geometry",
               "type": "geometry",
@@ -7301,8 +7297,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-13214",
               "name": "distX",
               "type": "number",
@@ -7310,8 +7306,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0181,
+              "y": 0.3069,
               "uniqueID": "id-13215",
               "name": "distY",
               "type": "number",
@@ -7319,8 +7315,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0181,
+              "y": 0.3727,
               "uniqueID": "id-13216",
               "name": "distZ",
               "type": "number",
@@ -7896,8 +7892,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-12497",
                           "name": "Number",
                           "type": "number",
@@ -7905,8 +7901,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-12498",
                           "name": "Geometry",
                           "type": "geometry",
@@ -7914,8 +7910,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-12499",
                           "name": "distX",
                           "type": "number",
@@ -7923,8 +7919,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-12500",
                           "name": "distY",
                           "type": "number",
@@ -7932,8 +7928,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-12501",
                           "name": "distZ",
                           "type": "number",
@@ -8235,8 +8231,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-12561",
                           "name": "Number",
                           "type": "number",
@@ -8244,8 +8240,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-12562",
                           "name": "Geometry",
                           "type": "geometry",
@@ -8253,8 +8249,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-12563",
                           "name": "distX",
                           "type": "number",
@@ -8262,8 +8258,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-12564",
                           "name": "distY",
                           "type": "number",
@@ -8271,8 +8267,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-12565",
                           "name": "distZ",
                           "type": "number",
@@ -8575,8 +8571,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-12625",
                           "name": "Number",
                           "type": "number",
@@ -8584,8 +8580,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-12626",
                           "name": "Geometry",
                           "type": "geometry",
@@ -8593,8 +8589,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-12627",
                           "name": "distX",
                           "type": "number",
@@ -8602,8 +8598,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-12628",
                           "name": "distY",
                           "type": "number",
@@ -8611,8 +8607,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-12629",
                           "name": "distZ",
                           "type": "number",
@@ -9686,8 +9682,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-12728",
                           "name": "Number",
                           "type": "number",
@@ -9695,8 +9691,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-12729",
                           "name": "Geometry",
                           "type": "geometry",
@@ -9704,8 +9700,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-12730",
                           "name": "distX",
                           "type": "number",
@@ -9713,8 +9709,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-12731",
                           "name": "distY",
                           "type": "number",
@@ -9722,8 +9718,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-12732",
                           "name": "distZ",
                           "type": "number",
@@ -10025,8 +10021,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-12792",
                           "name": "Number",
                           "type": "number",
@@ -10034,8 +10030,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-12793",
                           "name": "Geometry",
                           "type": "geometry",
@@ -10043,8 +10039,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-12794",
                           "name": "distX",
                           "type": "number",
@@ -10052,8 +10048,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.3532,
+                          "x": 0.0181,
+                          "y": 0.3069,
                           "uniqueID": "id-12795",
                           "name": "distY",
                           "type": "number",
@@ -10061,8 +10057,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.4288,
+                          "x": 0.0181,
+                          "y": 0.3727,
                           "uniqueID": "id-12796",
                           "name": "distZ",
                           "type": "number",
@@ -10788,8 +10784,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.1261,
+                      "x": 0.0181,
+                      "y": 0.1096,
                       "uniqueID": "id-12886",
                       "name": "Number",
                       "type": "number",
@@ -10797,8 +10793,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2018,
+                      "x": 0.0181,
+                      "y": 0.1754,
                       "uniqueID": "id-12887",
                       "name": "Geometry",
                       "type": "geometry",
@@ -10806,8 +10802,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2775,
+                      "x": 0.0181,
+                      "y": 0.2411,
                       "uniqueID": "id-12888",
                       "name": "distX",
                       "type": "number",
@@ -10815,8 +10811,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.3532,
+                      "x": 0.0181,
+                      "y": 0.3069,
                       "uniqueID": "id-12889",
                       "name": "distY",
                       "type": "number",
@@ -10824,8 +10820,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.4288,
+                      "x": 0.0181,
+                      "y": 0.3727,
                       "uniqueID": "id-12890",
                       "name": "distZ",
                       "type": "number",
@@ -11128,8 +11124,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.1261,
+                      "x": 0.0181,
+                      "y": 0.1096,
                       "uniqueID": "id-12950",
                       "name": "Number",
                       "type": "number",
@@ -11137,8 +11133,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2018,
+                      "x": 0.0181,
+                      "y": 0.1754,
                       "uniqueID": "id-12951",
                       "name": "Geometry",
                       "type": "geometry",
@@ -11146,8 +11142,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2775,
+                      "x": 0.0181,
+                      "y": 0.2411,
                       "uniqueID": "id-12952",
                       "name": "distX",
                       "type": "number",
@@ -11155,8 +11151,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.3532,
+                      "x": 0.0181,
+                      "y": 0.3069,
                       "uniqueID": "id-12953",
                       "name": "distY",
                       "type": "number",
@@ -11164,8 +11160,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.4288,
+                      "x": 0.0181,
+                      "y": 0.3727,
                       "uniqueID": "id-12954",
                       "name": "distZ",
                       "type": "number",
@@ -11674,24 +11670,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11391",
                   "name": "X_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-11392",
                   "name": "Y_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-11393",
                   "name": "Radius",
                   "options": []
@@ -11864,8 +11860,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-11428",
               "name": "outline",
               "type": "geometry",
@@ -11899,8 +11895,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11435",
                   "name": "outline",
                   "type": "geometry",
@@ -11918,8 +11914,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     }
                   ]
                 },
@@ -12060,8 +12055,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11463",
                   "name": "outline",
                   "type": "geometry",
@@ -12223,8 +12218,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11491",
                   "name": "outline",
                   "type": "geometry",
@@ -12238,8 +12233,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     },
                     {
                       "name": "y length",
@@ -12545,8 +12539,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-11544",
               "name": "outline",
               "type": "geometry",
@@ -12580,8 +12574,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11551",
                   "name": "outline",
                   "type": "geometry",
@@ -12599,8 +12593,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     }
                   ]
                 },
@@ -12741,8 +12734,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11579",
                   "name": "outline",
                   "type": "geometry",
@@ -12904,8 +12897,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11607",
                   "name": "outline",
                   "type": "geometry",
@@ -12919,8 +12912,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     },
                     {
                       "name": "y length",
@@ -13321,8 +13313,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11673",
                   "name": "Number",
                   "type": "number",
@@ -13330,8 +13322,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-11674",
                   "name": "Geometry",
                   "type": "geometry",
@@ -13339,8 +13331,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-11675",
                   "name": "distX",
                   "type": "number",
@@ -13348,8 +13340,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-11676",
                   "name": "distY",
                   "type": "number",
@@ -13357,8 +13349,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-11677",
                   "name": "distZ",
                   "type": "number",
@@ -13686,8 +13678,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11743",
                   "name": "Number",
                   "type": "number",
@@ -13695,8 +13687,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-11744",
                   "name": "Geometry",
                   "type": "geometry",
@@ -13704,8 +13696,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-11745",
                   "name": "distX",
                   "type": "number",
@@ -13713,8 +13705,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-11746",
                   "name": "distY",
                   "type": "number",
@@ -13722,8 +13714,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-11747",
                   "name": "distZ",
                   "type": "number",
@@ -14026,8 +14018,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11807",
                   "name": "Number",
                   "type": "number",
@@ -14035,8 +14027,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-11808",
                   "name": "Geometry",
                   "type": "geometry",
@@ -14044,8 +14036,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-11809",
                   "name": "distX",
                   "type": "number",
@@ -14053,8 +14045,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-11810",
                   "name": "distY",
                   "type": "number",
@@ -14062,8 +14054,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-11811",
                   "name": "distZ",
                   "type": "number",
@@ -14561,8 +14553,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.1261,
+          "x": 0.0181,
+          "y": 0.1096,
           "uniqueID": "id-11904",
           "name": "bracket",
           "type": "geometry",
@@ -14596,8 +14588,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-11911",
               "name": "bracket",
               "type": "geometry",
@@ -14688,8 +14680,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-11923",
                   "name": "Number",
                   "type": "number",
@@ -14697,8 +14689,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-11924",
                   "name": "Geometry",
                   "type": "geometry",
@@ -14706,8 +14698,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-11925",
                   "name": "distX",
                   "type": "number",
@@ -14715,8 +14707,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-11926",
                   "name": "distY",
                   "type": "number",
@@ -14724,8 +14716,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-11927",
                   "name": "distZ",
                   "type": "number",
@@ -15044,8 +15036,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-11994",
               "name": "pair",
               "type": "geometry",
@@ -15060,8 +15052,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 4,
-                  "currentEquation": "4"
+                  "ioValue": 4
                 },
                 {
                   "name": "Geometry",
@@ -15113,8 +15104,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-12000",
                   "name": "Number",
                   "type": "number",
@@ -15122,8 +15113,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-12001",
                   "name": "Geometry",
                   "type": "geometry",
@@ -15131,8 +15122,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-12002",
                   "name": "distX",
                   "type": "number",
@@ -15140,8 +15131,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-12003",
                   "name": "distY",
                   "type": "number",
@@ -15149,8 +15140,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-12004",
                   "name": "distZ",
                   "type": "number",
@@ -15600,8 +15591,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-12096",
               "name": "pair",
               "type": "geometry",
@@ -15799,8 +15790,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-12133",
               "name": "pair",
               "type": "geometry",
@@ -15866,8 +15857,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-12139",
                   "name": "Number",
                   "type": "number",
@@ -15875,8 +15866,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-12140",
                   "name": "Geometry",
                   "type": "geometry",
@@ -15884,8 +15875,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-12141",
                   "name": "distX",
                   "type": "number",
@@ -15893,8 +15884,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-12142",
                   "name": "distY",
                   "type": "number",
@@ -15902,8 +15893,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-12143",
                   "name": "distZ",
                   "type": "number",
@@ -16205,8 +16196,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-12203",
                   "name": "Number",
                   "type": "number",
@@ -16214,8 +16205,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-12204",
                   "name": "Geometry",
                   "type": "geometry",
@@ -16223,8 +16214,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-12205",
                   "name": "distX",
                   "type": "number",
@@ -16232,8 +16223,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-12206",
                   "name": "distY",
                   "type": "number",
@@ -16241,8 +16232,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-12207",
                   "name": "distZ",
                   "type": "number",
@@ -16686,8 +16677,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-12298",
               "name": "bracket",
               "type": "geometry",
@@ -18224,8 +18215,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.2018,
+      "x": 0.0181,
+      "y": 0.1754,
       "uniqueID": "id-13",
       "name": "Wing_Width",
       "options": []
@@ -18317,8 +18308,7 @@
           "ioValues": [
             {
               "name": "Number",
-              "ioValue": 4,
-              "currentEquation": "4"
+              "ioValue": 4
             },
             {
               "name": "Geometry",
@@ -18370,8 +18360,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-13290",
               "name": "Number",
               "type": "number",
@@ -18379,8 +18369,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-13291",
               "name": "Geometry",
               "type": "geometry",
@@ -18388,8 +18378,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-13292",
               "name": "distX",
               "type": "number",
@@ -18397,8 +18387,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0181,
+              "y": 0.3069,
               "uniqueID": "id-13293",
               "name": "distY",
               "type": "number",
@@ -18406,8 +18396,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0181,
+              "y": 0.3727,
               "uniqueID": "id-13294",
               "name": "distZ",
               "type": "number",
@@ -18979,8 +18969,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-13399",
               "name": "Number",
               "type": "number",
@@ -18988,8 +18978,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-13400",
               "name": "Geometry",
               "type": "geometry",
@@ -18997,8 +18987,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-13401",
               "name": "distX",
               "type": "number",
@@ -19006,8 +18996,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0181,
+              "y": 0.3069,
               "uniqueID": "id-13402",
               "name": "distY",
               "type": "number",
@@ -19015,8 +19005,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0181,
+              "y": 0.3727,
               "uniqueID": "id-13403",
               "name": "distZ",
               "type": "number",
@@ -19318,16 +19308,16 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.2775,
+      "x": 0.0181,
+      "y": 0.2411,
       "uniqueID": "id-4",
       "name": "Total_Depth",
       "options": []
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.3532,
+      "x": 0.0181,
+      "y": 0.3069,
       "uniqueID": "id-54",
       "name": "Ply_thick",
       "options": []
@@ -19818,8 +19808,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.4288,
+      "x": 0.0181,
+      "y": 0.3727,
       "uniqueID": "id-7",
       "name": "Total_Width",
       "options": []
@@ -19946,8 +19936,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-7753",
               "name": "Total_Width",
               "type": "number",
@@ -19955,8 +19945,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-7754",
               "name": "Total_Depth",
               "type": "number",
@@ -19964,8 +19954,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-7755",
               "name": "Wing_Width",
               "type": "number",
@@ -20038,8 +20028,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-7759",
                   "name": "width",
                   "type": "number",
@@ -20047,8 +20037,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-7760",
                   "name": "length",
                   "type": "number",
@@ -20056,8 +20046,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-7761",
                   "name": "radius",
                   "type": "number",
@@ -20065,8 +20055,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-7762",
                   "name": "height",
                   "type": "number",
@@ -20198,8 +20188,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-7766",
                   "name": "width",
                   "type": "number",
@@ -20207,8 +20197,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-7767",
                   "name": "length",
                   "type": "number",
@@ -20216,8 +20206,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-7768",
                   "name": "radius",
                   "type": "number",
@@ -20225,8 +20215,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-7769",
                   "name": "height",
                   "type": "number",
@@ -20452,8 +20442,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-7776",
                   "name": "width",
                   "type": "number",
@@ -20461,8 +20451,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-7777",
                   "name": "length",
                   "type": "number",
@@ -20470,8 +20460,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-7778",
                   "name": "radius",
                   "type": "number",
@@ -20479,8 +20469,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-7779",
                   "name": "height",
                   "type": "number",
@@ -20612,8 +20602,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-7783",
                   "name": "width",
                   "type": "number",
@@ -20621,8 +20611,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-7784",
                   "name": "length",
                   "type": "number",
@@ -20630,8 +20620,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-7785",
                   "name": "radius",
                   "type": "number",
@@ -20639,8 +20629,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-7786",
                   "name": "height",
                   "type": "number",
@@ -21413,8 +21403,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-7817",
               "name": "part_width",
               "options": []
@@ -21518,24 +21508,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-7824",
                   "name": "Shape",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-7825",
                   "name": "Distance",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-7826",
                   "name": "Spacing",
                   "options": []
@@ -21731,24 +21721,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-7834",
                   "name": "Shape",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-7835",
                   "name": "Distance",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-7836",
                   "name": "Spacing",
                   "options": []
@@ -22005,8 +21995,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-7847",
                   "name": "Geometry",
                   "type": "geometry",
@@ -22159,8 +22149,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-7854",
                   "name": "Geometry",
                   "type": "geometry",
@@ -22343,8 +22333,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-7860",
               "name": "width_clear",
               "options": []
@@ -23064,8 +23054,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-7888",
               "name": "part_width",
               "options": []
@@ -23322,8 +23312,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-7900",
               "name": "width_clear",
               "options": []
@@ -23438,8 +23428,8 @@
           "allAtoms": [
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-7902",
               "name": "Total_Depth",
               "type": "number",
@@ -23935,8 +23925,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.1261,
+                      "x": 0.0181,
+                      "y": 0.1096,
                       "uniqueID": "id-7926",
                       "name": "part_width",
                       "options": []
@@ -24198,8 +24188,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2018,
+                      "x": 0.0181,
+                      "y": 0.1754,
                       "uniqueID": "id-7937",
                       "name": "width_clear",
                       "options": []
@@ -24307,24 +24297,24 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-7944",
                           "name": "Shape",
                           "options": []
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-7945",
                           "name": "Distance",
                           "options": []
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-7946",
                           "name": "Spacing",
                           "options": []
@@ -24488,24 +24478,24 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-7953",
                           "name": "Shape",
                           "options": []
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-7954",
                           "name": "Distance",
                           "options": []
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-7955",
                           "name": "Spacing",
                           "options": []
@@ -24664,8 +24654,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-7962",
                           "name": "Geometry",
                           "type": "geometry",
@@ -24818,8 +24808,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-7969",
                           "name": "Geometry",
                           "type": "geometry",
@@ -25884,8 +25874,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.1261,
+                      "x": 0.0181,
+                      "y": 0.1096,
                       "uniqueID": "id-8009",
                       "name": "part_width",
                       "options": []
@@ -26147,8 +26137,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2018,
+                      "x": 0.0181,
+                      "y": 0.1754,
                       "uniqueID": "id-8020",
                       "name": "width_clear",
                       "options": []
@@ -26256,24 +26246,24 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-8027",
                           "name": "Shape",
                           "options": []
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-8028",
                           "name": "Distance",
                           "options": []
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-8029",
                           "name": "Spacing",
                           "options": []
@@ -26437,24 +26427,24 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-8036",
                           "name": "Shape",
                           "options": []
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2018,
+                          "x": 0.0181,
+                          "y": 0.1754,
                           "uniqueID": "id-8037",
                           "name": "Distance",
                           "options": []
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.2775,
+                          "x": 0.0181,
+                          "y": 0.2411,
                           "uniqueID": "id-8038",
                           "name": "Spacing",
                           "options": []
@@ -26613,8 +26603,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-8045",
                           "name": "Geometry",
                           "type": "geometry",
@@ -26767,8 +26757,8 @@
                         },
                         {
                           "atomType": "Input",
-                          "x": 0.0208,
-                          "y": 0.1261,
+                          "x": 0.0181,
+                          "y": 0.1096,
                           "uniqueID": "id-8052",
                           "name": "Geometry",
                           "type": "geometry",
@@ -27593,48 +27583,48 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0181,
+              "y": 0.1754,
               "uniqueID": "id-8079",
               "name": "BBheight1",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0181,
+              "y": 0.2411,
               "uniqueID": "id-8080",
               "name": "part_width",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0181,
+              "y": 0.3069,
               "uniqueID": "id-8081",
               "name": "BBheight2",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0181,
+              "y": 0.3727,
               "uniqueID": "id-8082",
               "name": "BBheight3",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.5045,
+              "x": 0.0181,
+              "y": 0.4384,
               "uniqueID": "id-8083",
               "name": "SBheight1",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.5802,
+              "x": 0.0181,
+              "y": 0.5042,
               "uniqueID": "id-8084",
               "name": "SBheight2",
               "options": []
@@ -27749,8 +27739,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.5045,
+      "x": 0.0181,
+      "y": 0.4384,
       "uniqueID": "id-9186",
       "name": "Seat_Height",
       "type": "number",
@@ -28465,8 +28455,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.1261,
+          "x": 0.0181,
+          "y": 0.1096,
           "uniqueID": "id-9576",
           "name": "bracket",
           "type": "geometry",
@@ -28500,8 +28490,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-9583",
               "name": "bracket",
               "type": "geometry",
@@ -28873,8 +28863,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-9653",
               "name": "rib",
               "type": "geometry",
@@ -28965,8 +28955,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-9665",
                   "name": "Number",
                   "type": "number",
@@ -28974,8 +28964,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-9666",
                   "name": "Geometry",
                   "type": "geometry",
@@ -28983,8 +28973,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-9667",
                   "name": "distX",
                   "type": "number",
@@ -28992,8 +28982,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-9668",
                   "name": "distY",
                   "type": "number",
@@ -29001,8 +28991,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-9669",
                   "name": "distZ",
                   "type": "number",
@@ -29388,8 +29378,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-9748",
               "name": "rib",
               "type": "geometry",
@@ -29455,8 +29445,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-9754",
                   "name": "Number",
                   "type": "number",
@@ -29464,8 +29454,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-9755",
                   "name": "Geometry",
                   "type": "geometry",
@@ -29473,8 +29463,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-9756",
                   "name": "distX",
                   "type": "number",
@@ -29482,8 +29472,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-9757",
                   "name": "distY",
                   "type": "number",
@@ -29491,8 +29481,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-9758",
                   "name": "distZ",
                   "type": "number",
@@ -29902,8 +29892,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-9843",
               "name": "rib",
               "type": "geometry",
@@ -30101,8 +30091,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0181,
+              "y": 0.1096,
               "uniqueID": "id-9880",
               "name": "rib",
               "type": "geometry",
@@ -30342,8 +30332,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.5802,
+      "x": 0.0181,
+      "y": 0.5042,
       "uniqueID": "id-9269",
       "name": "Screw_Hole",
       "type": "number",
@@ -30842,8 +30832,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-9362",
                   "name": "Number",
                   "type": "number",
@@ -30851,8 +30841,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-9363",
                   "name": "Geometry",
                   "type": "geometry",
@@ -30860,8 +30850,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-9364",
                   "name": "distX",
                   "type": "number",
@@ -30869,8 +30859,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0181,
+                  "y": 0.3069,
                   "uniqueID": "id-9365",
                   "name": "distY",
                   "type": "number",
@@ -30878,8 +30868,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0181,
+                  "y": 0.3727,
                   "uniqueID": "id-9366",
                   "name": "distZ",
                   "type": "number",
@@ -31897,24 +31887,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0181,
+                  "y": 0.1096,
                   "uniqueID": "id-9940",
                   "name": "X_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0181,
+                  "y": 0.1754,
                   "uniqueID": "id-9941",
                   "name": "Y_Length",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0181,
+                  "y": 0.2411,
                   "uniqueID": "id-9942",
                   "name": "Radius",
                   "options": []
